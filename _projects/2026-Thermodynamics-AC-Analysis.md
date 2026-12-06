@@ -29,12 +29,15 @@ The following assumptions are made for the analysis:
 -Compressor isentropic efficiency is 75% for both refrigerants.
 -Changes in kinetic and potential energy are negligible.
 
-Pressure Calculation:
+Pressure Calculations:
 Evaporator pressure (Pe): Saturated R-1234yf at 5C, use saturated-temperature table.
 -Pe = 3.72bar
 Condensor pressure (Pc): Saturated R-1234yf at 50C, use saturated-temperature table.
 -Pc = 13.02bar
+Compressor ratio (rc):
+-rc = Pc/Pe = 3.491
 
+![Shaded rendering of earlier version]({{ "/assets/images/Thermo-State-Table.png" | relative_url }}){: .inline-image-r style="width: 200px"}
 
 For a class, we were asked to CAD a complex object. This design was...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec accumsan leo. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Aenean faucibus luctus est, sed bibendum tellus. 
 
