@@ -64,9 +64,4 @@ The R-1234yf results are compared with the supplied R-134a baseline below. Perce
 
 ## Engineering Discussion
 
-The R-1234yf air conditioning system has the same cooling capacity as the R-134a system, several differences must by made to the system to preserve this. The refrigeration effect decreases by 25.18%, meaning that the mass flow rate of refrigerant must increase by 33.65% in order to preserve the fixed performance quantities. This means that the volumetric flow rate 
-
-## References
-
-- MAE 2210, *Automobile Air-Conditioning System: R-134a Baseline and Conversion to R-1234yf* (assignment and supplied R-134a baseline).
-- Supplied R-1234yf property tables, `R1234yf_Property_Tables_MAE2210_Textbook_Format.xlsx`.
+The R-1234yf air conditioning system has the same cooling capacity as the R-134a system, several differences must by made to the system to preserve this. The refrigeration effect decreases by 25.18%, meaning that the mass flow rate of refrigerant must increase by 33.65% in order to preserve the fixed performance quantities. This means that the volumetric flow rate must increase by 14.52% and corespondingly, the compressor displacement increases by 14.52%. Additionally, the compressor must be supplied 10.61% more power and must reject 2.29% more heat, which may mean the condenser needs to be physically redesigned to better accommodate heat transfer. Finally, the evaporator will experience 2.87% more pressure, so physical design changes may be necessary for the stability of the evaporator.
