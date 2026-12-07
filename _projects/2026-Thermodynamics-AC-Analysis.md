@@ -10,22 +10,24 @@ imagealt: Diagram of AC system thermodynamic cycle.
 ## Introduction
 
 The objective of this project was to evaluate the effects of changing the refrigerant in an automobile air-conditioning system, while preserving the opperating requirements of the original system listed below:
--Evaporator cooling capacity: 6.5Kw
--Evaporator saturation temperature: 5C
--Condenser saturation temperature: 50C
--Compressor inlet superheat: 0K
--Condenser outlet subcooling: 0K
--Compressor isentropic efficiency: 0.75
--Expansion valve: Isenthalpic
+
+- Evaporator cooling capacity: 6.5Kw
+- Evaporator saturation temperature: 5C
+- Condenser saturation temperature: 50C
+- Compressor inlet superheat: 0K
+- Condenser outlet subcooling: 0K
+- Compressor isentropic efficiency: 0.75
+- Expansion valve: Isenthalpic
 
 The following assumptions are made for the analysis:
--Steady state operation.
--Negligible pressure losses in the evaporator, condenser, and connecting lines.
--Saturated vapor enters the compressor (zero suction superheat).
--Saturated vapor enters the compressor (zero suction superheat).
--The expansion valve is isenthalpic: h4 = h3.
--Compressor isentropic efficiency is 75% for both refrigerants.
--Changes in kinetic and potential energy are negligible.
+
+- Steady state operation.
+- Negligible pressure losses in the evaporator, condenser, and connecting lines.
+- Saturated vapor enters the compressor (zero suction superheat).
+- Saturated vapor enters the compressor (zero suction superheat).
+- The expansion valve is isenthalpic: h4 = h3.
+- Compressor isentropic efficiency is 75% for both refrigerants.
+- Changes in kinetic and potential energy are negligible.
 
 
 ## Pressure Calculations:
