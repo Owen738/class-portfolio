@@ -7,9 +7,7 @@ featured: True   # change to true to always show this project on your home page
 image: /assets/images/AC-system-diagram.png
 imagealt: Diagram of AC system thermodynamic cycle.
 ---
-
-> 📄 **Example page.** Replace all of it with your own project. The Latin text below is
-> filler, here to show what a finished page looks like.
+## Introduction
 
 The objective of this project was to evaluate the effects of changing the refrigerant in an automobile air-conditioning system, while preserving the opperating requirements of the original system listed below:
 -Evaporator cooling capacity: 6.5Kw
@@ -29,7 +27,9 @@ The following assumptions are made for the analysis:
 -Compressor isentropic efficiency is 75% for both refrigerants.
 -Changes in kinetic and potential energy are negligible.
 
-Pressure Calculations:
+
+## Pressure Calculations:
+
 Evaporator pressure (Pe): Saturated R-1234yf at 5C, use saturated-temperature table.
 -Pe = 3.72bar
 Condensor pressure (Pc): Saturated R-1234yf at 50C, use saturated-temperature table.
@@ -37,26 +37,36 @@ Condensor pressure (Pc): Saturated R-1234yf at 50C, use saturated-temperature ta
 Compressor ratio (rc):
 -rc = Pc/Pe = 3.491
 
-![Shaded rendering of earlier version]({{ "/assets/images/Thermo-State-Table.png" | relative_url }}){: .inline-image-r style="width: 200px"}
 
-Mass Flow Calculation:
+## R-1234yf State Table
 
-![Shaded rendering of earlier version]({{ "/assets/images/Thermo-quantity-comp.png" | relative_url }}){: .inline-image-r style="width: 200px"}
+![R-1234yf thermodynamic state table]({{ '/assets/images/Thermo-State-Table.png' | relative_url }})
 
-For a class, we were asked to CAD a complex object. This design was...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec accumsan leo. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Aenean faucibus luctus est, sed bibendum tellus. 
+*Table 1. Thermodynamic properties of R-1234yf at each state. State 2s is the ideal isentropic compressor outlet.*
 
-Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
 
-![Shaded rendering of earlier version]({{ "/assets/images/radio-machine.jpg" | relative_url }}){: .inline-image-r style="width: 200px"}
+## Property Calculations
 
-Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
+![Handwritten calculations for refrigerant mass flow, compressor power, cooling COP, condenser heat rejection, and compressor inlet volumetric flow]({{ '/assets/images/Thermo-calculations.jpg' | relative_url }})
 
-Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
+*Figure 1. R-1234yf performance calculations.*
 
-I was inspired by this old radio when I made this rendering:
 
-![Photo of old radio]({{ "/assets/images/old-radio.jpg" | relative_url }}){: .inline-image-l}
+## Refrigerant Comparison
 
-Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
+The R-1234yf results are compared with the supplied R-134a baseline below. Percentage changes are calculated relative to the original R-134a system.
 
-Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
+
+![Performance comparison of R-134a and R-1234yf, including net and percentage changes]({{ '/assets/images/Thermo-quantity-comp.png' | relative_url }})
+
+*Table 2. Performance comparison between the original and redesigned refrigeration systems.*
+
+
+## Engineering Discussion
+
+The R-1234yf air conditioning system has the same cooling capacity as the R-134a system, several differences must by made to the system to preserve this. The refrigeration effect decreases by 25.18%, meaning that the mass flow rate of refrigerant must increase by 33.65% in order to preserve the fixed performance quantities. This means that the volumetric flow rate 
+
+## References
+
+- MAE 2210, *Automobile Air-Conditioning System: R-134a Baseline and Conversion to R-1234yf* (assignment and supplied R-134a baseline).
+- Supplied R-1234yf property tables, `R1234yf_Property_Tables_MAE2210_Textbook_Format.xlsx`.

@@ -9,8 +9,6 @@ image: /assets/images/M1_propulsion_airframe_envelope.jpg
 imagealt: Graph of Thrust vs. Airspeed and Drag vs. Airspeed, with labels for criuse velocity.
 ---
 
-> 📄 **Example page.** Replace all of it with your own project. The Latin text below is
-> filler, here to show what a finished page looks like.
 
 As part of my work as Propulsion Subteam Lead for Cornell Design Build Fly, I rebuilt the propulsion section of our aircraft sizing and scoring script in Python. My main goal was to develop a continuous propulsion model that would give the optimizer more freedom in selecting propeller geometries rather than limiting it to a predetermined set of propellers. One of the biggest challenges throughout development was finding a balance between computational speed and accuracy. Since the sizing script evaluates thousands of potential aircraft configurations, I spent a considerable amount of time researching and benchmarking interpolation methods, restructuring how data was stored and accessed, and implementing vectorization and caching to reduce computation time. I am continuing to improve the accuracy of the continuous model, particularly in regions where propeller data is limited, while using commercial simulation software and physical thrust stand testing to evaluate its performance.
 
