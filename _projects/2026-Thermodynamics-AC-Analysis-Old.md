@@ -1,9 +1,9 @@
 ---
 layout: project
-title: Automobile Air-Conditioning Redesign
+title: Automobile Air-Conditioning Redesign Old
 description: Thermodynamic Analysis
 technologies:
-featured: True   # change to true to always show this project on your home page
+featured: false   # change to true to always show this project on your home page
 image: /assets/images/AC-system-diagram.png
 imagealt: Diagram of AC system thermodynamic cycle.
 ---
