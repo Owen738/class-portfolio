@@ -34,8 +34,10 @@ The following assumptions are made for the analysis:
 
 Evaporator pressure (Pe): Saturated R-1234yf at 5C, use saturated-temperature table.
 - Pe = 3.72bar
+
 Condensor pressure (Pc): Saturated R-1234yf at 50C, use saturated-temperature table.
 - Pc = 13.02bar
+
 Compressor ratio (rc):
 - rc = Pc/Pe = 3.491
 
