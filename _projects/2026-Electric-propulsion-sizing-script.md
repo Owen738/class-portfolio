@@ -6,7 +6,7 @@ technologies:
   - Python
 featured: True   # change to true to always show this project on your home page
 image: /assets/images/M1_propulsion_airframe_envelope.jpg
-imagealt: Graph of Thrust vs. Airspeed and Drag vs. Airspeed, with labels for criuse velocity.
+imagealt: Graph of Thrust (N) vs. Airspeed (m/s) and Drag (N) vs. Airspeed (m/s), with labels for criuse velocity.
 ---
 
 
