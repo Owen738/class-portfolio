@@ -202,11 +202,57 @@ All members had factors of safety above two, meaning that the design passed the 
 
 ## Vertical Deflection Analysis
 
-[Document the deflection calculation and verify the maximum vertical deflection against the allowable limit.]
+The unit-load method was used to calculate the vertical deflection of the truss under pedestrian loading and self-weight.
+
+### Methodology
+
+To determine the deflection at a joint, all existing loads were removed from the simulation and a single 1 kN downward force was applied at that joint. The resulting member forces were divided by the applied load to obtain the virtual force coefficients.
+
+$$
+n_i=\frac{N_{v,i}}{P_v}
+$$
+
+<figure style="width: 85%; margin: 1.5rem auto;">
+  <img src="{{ '/assets/images/Virtual%20loading%20truss.png' | relative_url }}" alt="Truss model with virtual loading for the vertical deflection analysis" style="display: block; width: 100%; height: auto;">
+  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>Virtual loading truss model for the vertical deflection analysis.</em></figcaption>
+</figure>
+
+Using these coefficients and the member forces from the combined loading analysis, vertical deflection was calculated using the following formula:
+
+$$
+\delta=\sum_{i=1}^{23}\frac{N_i n_i L_i}{E_i A_i}
+$$
+
+### Results
+
+The deflection of half of the nodes was calculated and verified to be below the design constrain of 25mm. As the bridge is symetrical, this means all nodes deflect an acceptable amount.
+
+<figure style="width: 85%; margin: 1.5rem auto;">
+  <img src="{{ '/assets/images/Vertical%20deflections.png' | relative_url }}" alt="Vertical deflection results for the truss joints" style="display: block; width: 100%; height: auto;">
+  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>Vertical deflection results for the truss joints.</em></figcaption>
+</figure>
 
 ## Final Design
 
-[Add the final drawing, member sizes, total mass of both longitudinal trusses, and verification of the design requirements.]
+| Parameter | Value |
+| --- | --- |
+| Bridge Span | 12 m |
+| Truss height | 2.0m |
+| Bridge width | 2.0 m |
+| Minimum factor of safety | 2.62 |
+| Support conditions | Pin and roller |
+| Structural configuration | planar, pin-jointed truss |
+
+<figure style="width: 85%; margin: 1.5rem auto;">
+  <img src="{{ '/assets/images/Final%20truss%20layout.jpg' | relative_url }}" alt="Final truss layout" style="display: block; width: 100%; height: auto;">
+  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>Final truss layout.</em></figcaption>
+</figure>
+
+<figure style="width: 85%; margin: 1.5rem auto;">
+  <img src="{{ '/assets/images/final%20member%20data.png' | relative_url }}" alt="Final truss member data" style="display: block; width: 100%; height: auto;">
+  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>Final truss member data.</em></figcaption>
+</figure>
+
 
 ## Engineering Discussion
 
