@@ -58,9 +58,30 @@ After researching different truss designs, I selected the Warren truss for its e
 | Vertical load | 30 kN |
 | Material | Structural Steel |
 
-### Comparison Methods
+### Comparison
 
+Each design was constructed in truzme.com where I could visualize the truss and analyze member lengths.
 
+<img src="{{ '/assets/images/base-6panel-truss.png' | relative_url }}" alt="Base six-panel Warren truss model" style="display: block; width: 85%; max-width: 85%; height: auto; margin: 1rem auto;">
+
+An evenly distributed load of 15kN was applied to the trusses by placing a load on each node corresponding to the amount of the bridge that node supports. This is why the two nodes on the end have half the load of the central nodes.
+
+<figure style="width: 85%; margin: 1.5rem auto;">
+  <img src="{{ '/assets/images/prelimnary%20loaded%204panel.png' | relative_url }}" alt="Preliminary four-panel Warren truss with applied nodal loads" style="display: block; width: 100%; height: auto;">
+  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>Four-panel Warren truss with preliminary loading.</em></figcaption>
+</figure>
+
+<figure style="width: 85%; margin: 1.5rem auto;">
+  <img src="{{ '/assets/images/preliminary%20loaded%206panel.png' | relative_url }}" alt="Preliminary six-panel Warren truss with applied nodal loads" style="display: block; width: 100%; height: auto;">
+  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>Six-panel Warren truss with preliminary loading.</em></figcaption>
+</figure>
+
+<figure style="width: 85%; margin: 1.5rem auto;">
+  <img src="{{ '/assets/images/preliminary%20loaded%208panel.png' | relative_url }}" alt="Preliminary eight-panel Warren truss with applied nodal loads" style="display: block; width: 100%; height: auto;">
+  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>Eight-panel Warren truss with preliminary loading.</em></figcaption>
+</figure>
+
+Using this software I was able to 
 ## Detailed Truss Geometry and Loading Analysis
 
 [Add the dimensioned geometry, joint and member labels, loading diagram, support reactions, and member forces. Include a representative method-of-joints hand calculation.]
