@@ -1,0 +1,83 @@
+---
+layout: project
+title: Pedestrian Truss Bridge Design
+description: ENGRD 2020 — Statics and Mechanics of Materials
+technologies:
+featured: false
+image: # Add the project image path under /assets/images/.
+imagealt: # Describe the project image once added.
+---
+
+## Introduction
+
+This project required me to design a light weight pedestrian bridge across a narrow gorge. I began by researching truss layouts. As my goal was to create a small bridge with low mass, I settled on a Warren truss, which requires minimal materials and is efficient for short spans [1]. Once I had settled on the Warren truss, I evaluated 4-panel, 6-panel, and 8-panel designs, fixing truss height, material, and crossectional shape. I applied an identical load to the 3 designs and calculated the minimum mass each truss would need to be, based off of buckling for members in compression (long thin structural steel members in compression will almost always buckle before reaching yeild stress) and yield stress for members in tension. The six-panel design was selected due to being the lightest. I then conducted the same analysis process on 3 6-panel designs, comparing truss heights of 2m, 2.5m, and 3m. The lightest design after these analyses was a 6-panel Warren truss with a height of 2m.
+
+With my overall geometry selected, I researched materials and settled on structural steel due to its high load bearing capacity [2]. For the cross-sectional area I selected a solid circle. Circular cross-sections minimize exposed surface area, thus making truss members more resistant to environmental effects such as ice build-up (a common problem in Ithaca), and leading to a longer lasting bridge [3].
+
+Once my materials and all geometries were selected, I sized each member of the truss independantly, to find the member radii that yielded safety of 3 for each member (buckling for compression members and yield stress for tension members), assuming a maximum and uniformly distributed load of 30kN and a weightless truss. I then calculated the mass of each truss and added the additional load to each of the nodes and did a thourough factor of safety analysis. For each compression member I calculated the yield stress and buckling factor of safey, and for each tension member I calculated the yield stress factor of safety. I then verified that every factor of safety was greater than the minimum factor of safety (2).
+
+Finally, I used the the unit load method to determine the vertical deflection of each node was below the minimum of 25mm.
+
+## Design Requirements and Assumptions
+
+| Parameter | Requirement |
+| --- | --- |
+| Bridge Span | 12 m |
+| Truss height | 2.0-3.0 m |
+| Bridge width | 2.0 m |
+| Maximum vertical load | 30 kN |
+| Minimum factor of safety | 2.0 |
+| Maximum allowable vertical deflection | 25 mm |
+| Support conditions | Pin and roller |
+| Structural configuration | planar, pin-jointed truss |
+
+### Assumptions:
+- Pedestrian load is applied uniformly
+- Bridge is supported by two identical longitudinal trusses
+- Identical loading on both trusses
+- Straight members
+- Idealized pin joints
+
+## Initial Design Research
+
+<img src="{{ '/assets/images/pratt-howe-warren.png' | relative_url }}" alt="Comparison of Pratt, Howe, and Warren truss configurations" style="display: block; width: 90%; max-width: 90%; height: auto; margin: 1rem auto;">
+
+[Summarize the research and reasoning behind investigating Warren trusses.]
+
+## Preliminary Design Comparison
+
+[Present the four-, six-, and eight-panel comparison, preliminary sizing assumptions, and results supporting the selected configuration.]
+
+## Detailed Truss Geometry and Loading Analysis
+
+[Add the dimensioned geometry, joint and member labels, loading diagram, support reactions, and member forces. Include a representative method-of-joints hand calculation.]
+
+<!-- Figure format used by this portfolio:
+![Description of figure]({{ '/assets/images/filename.png' | relative_url }})
+
+*Figure 1. Figure caption.*
+-->
+
+## Material Selection and Member Sizing
+
+[Document the selected material properties, cross sections, member dimensions, and yielding and buckling checks.]
+
+## Self-Weight Analysis
+
+[Calculate structural mass, distribute member weights to the joints, and present updated member forces and factors of safety.]
+
+## Vertical Deflection Analysis
+
+[Document the deflection calculation and verify the maximum vertical deflection against the allowable limit.]
+
+## Final Design
+
+[Add the final drawing, member sizes, total mass of both longitudinal trusses, and verification of the design requirements.]
+
+## Engineering Discussion
+
+[Discuss design tradeoffs, refinements, limitations, and recommendations.]
+
+## References
+
+[List the sources used for research, material properties, and analysis.]
