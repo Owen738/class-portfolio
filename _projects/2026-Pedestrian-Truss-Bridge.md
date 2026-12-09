@@ -42,11 +42,24 @@ Finally, I used the the unit load method to determine the vertical deflection of
 
 <img src="{{ '/assets/images/pratt-howe-warren.png' | relative_url }}" alt="Comparison of Pratt, Howe, and Warren truss configurations" style="display: block; width: 90%; max-width: 90%; height: auto; margin: 1rem auto;">
 
-[Summarize the research and reasoning behind investigating Warren trusses.]
+After researching different truss designs, I selected the Warren truss for its efficient use of material. Unlike Pratt and Howe trusses, the traditional Warren truss does not require vertical members. Since the goal of this project is to design a small, lightweight bridge, minimizing the complexity and the number of members makes the Warren truss a good starting point. [1]
 
 ## Preliminary Design Comparison
 
-[Present the four-, six-, and eight-panel comparison, preliminary sizing assumptions, and results supporting the selected configuration.]
+### Evaluated configurations
+
+<img src="{{ '/assets/images/4-6-8-panel.png' | relative_url }}" alt="Comparison of four-, six-, and eight-panel Warren truss configurations" style="display: block; width: 85%; max-width: 85%; height: auto; margin: 1rem auto;">
+*4-panel Warren: 15 members, 6-panel Warren: 23 members, 8-panel Warren: 31 members
+
+### Fixed Comparison Parameters
+ 
+| Truss height | 2.5 m |
+| Cross-sectional shape | solid circle |
+| Vertical load | 30 kN |
+| Material | Structural Steel |
+
+### Comparison Methods
+
 
 ## Detailed Truss Geometry and Loading Analysis
 
