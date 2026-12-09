@@ -49,7 +49,7 @@ After researching different truss designs, I selected the Warren truss for its e
 ### Evaluated configurations
 
 <img src="{{ '/assets/images/4-6-8-panel.png' | relative_url }}" alt="Comparison of four-, six-, and eight-panel Warren truss configurations" style="display: block; width: 85%; max-width: 85%; height: auto; margin: 1rem auto;">
-*4-panel Warren: 15 members, 6-panel Warren: 23 members, 8-panel Warren: 31 members
+*4-panel Warren: 15 members, 6-panel Warren: 23 members, 8-panel Warren: 31 members*
 
 ### Fixed Comparison Parameters
  
@@ -58,7 +58,7 @@ After researching different truss designs, I selected the Warren truss for its e
 | Vertical load | 30 kN |
 | Material | Structural Steel |
 
-### Comparison
+### Panel Comparison
 
 Each design was constructed in truzme.com where I could visualize the truss and analyze member lengths.
 
@@ -81,7 +81,39 @@ An evenly distributed load of 15kN was applied to the trusses by placing a load 
   <figcaption style="text-align: center; margin-top: 0.5rem;"><em>Eight-panel Warren truss with preliminary loading.</em></figcaption>
 </figure>
 
-Using this software I was able to 
+Using this software I was able to find the internal loads and reaction forces for all members in the 3 trusses. This could be manualy solved using force and moment balancing and the method of joints (example below).
+
+<figure style="width: 85%; margin: 1.5rem auto;">
+  <img src="{{ '/assets/images/sample%20method%20of%20joints-5.jpg' | relative_url }}" alt="Sample method-of-joints calculation for the truss" style="display: block; width: 100%; height: auto;">
+  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>Sample method-of-joints calculation.</em></figcaption>
+</figure>
+
+I selected a circular solid member cross-section and structural steel member material to fix material properties in my comparison. Using member length, member load, and the properties of solid circular structural steel members, I was able to calculate the minimum volume and mass that each member would have to be to support the 15kN load. For members in compression this was determined based on buckling, while for members in tension this was determined based on yield stress.
+- Required volume for compression members was calculated using the formula $$V_{\min} = \pi L\sqrt{\frac{4PL^2}{\pi^3 E}}$$
+- Required for tension members was calculated using the formula $$V_{\min} = \frac{|P|L}{\sigma_y}$$
+- Required mass was calculated using the formula $$m = \rho V$$
+
+<figure style="width: 85%; margin: 1.5rem auto;">
+  <img src="{{ '/assets/images/prelim%204%20panel%20analysis.png' | relative_url }}" alt="Preliminary analysis of the four-panel Warren truss" style="display: block; width: 100%; height: auto;">
+  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>Four-panel Warren truss preliminary analysis.</em></figcaption>
+</figure>
+
+<figure style="width: 85%; margin: 1.5rem auto;">
+  <img src="{{ '/assets/images/prelim%206%20panel%20analysis.png' | relative_url }}" alt="Preliminary analysis of the six-panel Warren truss" style="display: block; width: 100%; height: auto;">
+  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>Six-panel Warren truss preliminary analysis.</em></figcaption>
+</figure>
+
+<figure style="width: 85%; margin: 1.5rem auto;">
+  <img src="{{ '/assets/images/prelim%208%20panel%20analysis.png' | relative_url }}" alt="Preliminary analysis of the eight-panel Warren truss" style="display: block; width: 100%; height: auto;">
+  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>Eight-panel Warren truss preliminary analysis.</em></figcaption>
+</figure>
+
+With all other parameters fixed, a 6-panel truss is the lightest design, and it thus selected for this project.
+
+### Height Comparison
+
+
+
 ## Detailed Truss Geometry and Loading Analysis
 
 [Add the dimensioned geometry, joint and member labels, loading diagram, support reactions, and member forces. Include a representative method-of-joints hand calculation.]
