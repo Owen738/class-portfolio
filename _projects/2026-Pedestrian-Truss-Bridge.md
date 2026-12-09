@@ -4,8 +4,8 @@ title: Pedestrian Truss Bridge Design
 description: ENGRD 2020 — Statics and Mechanics of Materials
 technologies:
 featured: false
-image: # Add the project image path under /assets/images/.
-imagealt: # Describe the project image once added.
+image: /assets/images/Final%20truss%20layout.jpg
+imagealt: Final pedestrian truss bridge layout.
 ---
 
 ## Introduction
@@ -16,7 +16,7 @@ With my overall geometry selected, I researched materials and settled on structu
 
 Once my materials and all geometries were selected, I sized each member of the truss independantly, to find the member radii that yielded safety of 3 for each member (buckling for compression members and yield stress for tension members), assuming a maximum and uniformly distributed load of 30kN and a weightless truss. I then calculated the mass of each truss and added the additional load to each of the nodes and did a thourough factor of safety analysis. For each compression member I calculated the yield stress and buckling factor of safey, and for each tension member I calculated the yield stress factor of safety. I then verified that every factor of safety was greater than the minimum factor of safety (2).
 
-Finally, I used the the unit load method to determine the vertical deflection of each node was below the minimum of 25mm.
+Finally, I used the the unit load method to determine the vertical deflection of each node was below the maximum of 25mm.
 
 ## Design Requirements and Assumptions
 
@@ -52,11 +52,14 @@ Each design was constructed in truzme.com where I could visualize the truss and 
 
 ### Evaluated configurations
 
-<img src="{{ '/assets/images/4-6-8-panel.png' | relative_url }}" alt="Comparison of four-, six-, and eight-panel Warren truss configurations" style="display: block; width: 85%; max-width: 85%; height: auto; margin: 1rem auto;">
-*4-panel Warren: 15 members, 6-panel Warren: 23 members, 8-panel Warren: 31 members*
+<figure style="width: 85%; margin: 1.5rem auto;">
+  <img src="{{ '/assets/images/4-6-8-panel.png' | relative_url }}" alt="Comparison of four-, six-, and eight-panel Warren truss configurations" style="display: block; width: 100%; height: auto;">
+  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>4-panel Warren: 15 members, 6-panel Warren: 23 members, 8-panel Warren: 31 members</em></figcaption>
+</figure>
 
 ### Panel Comparison: Fixed Comparison Parameters
- 
+| Parameter | Value |
+| --- | --- |
 | Truss height | 2.5 m |
 | Cross-sectional shape | solid circle |
 | Vertical load | 30 kN |
@@ -237,7 +240,8 @@ The deflection of half of the nodes was calculated and verified to be below the 
 | Parameter | Value |
 | --- | --- |
 | Bridge Span | 12 m |
-| Truss height | 2.0m |
+| Truss Mass | 282.7 kg |
+| Truss height | 2.0 m |
 | Bridge width | 2.0 m |
 | Minimum factor of safety | 2.62 |
 | Support conditions | Pin and roller |
@@ -256,8 +260,16 @@ The deflection of half of the nodes was calculated and verified to be below the 
 
 ## Engineering Discussion
 
-[Discuss design tradeoffs, refinements, limitations, and recommendations.]
+A major takeaway from this project was that designing a lightweight bridge involves more than just selecting an efficient truss geometry. I started this project with research and settled on a Warren truss because for many similar scenarios it is the best for weight reduction. However, some of my peers who used different configurations ended up with much lighter designs. While some designs may distribute loads more evenly, they may also require more material due to the length and number of their members. Actually calculating internal loads and required masses for each member provides much more useful guidance. 
+
+There is also room for improvement in the member sizing process. Using an initial factor of safety of 3 provided a conservative way to account for self-weight without having to repeatedly resize members. However, this likely resulted in some members being larger than necessary. An iterative sizing process could help reduce this excess material while still satisfying the design requirements.
+
+If I were to continue developing this design, I would also investigate the use of hollow circular members. Moving material away from the center of the cross section increases buckling resistance for a given amount of material, potentially allowing for significant weight savings in compression members. Additionally, I would consider other base designs beyond a Warren Truss.
 
 ## References
 
-[List the sources used for research, material properties, and analysis.]
+[1] Astin, “Which truss bridge is the strongest?,” Evercross Bridge, Jan. 1, 2025. [Online]. Available: https://www.baileybridgesolution.com/which-truss-bridge-is-the-strongest.html. [Accessed: Dec. 9, 2026].
+
+[2] U.S. Bridge, “Advantages of steel truss bridge construction,” Short Span Steel Bridge Alliance. [Online]. Available: https://www.shortspansteelbridges.org/steel-truss-bridge-advantages/. [Accessed: Dec. 9, 2026].
+
+[3] Pratley’s Builders Beams, “Comparing rectangular vs circular hollow sections: Pros, cons & applications,” Pratley’s, Jun. 6, 2025. [Online]. Available: https://pratleys.com/comparing-rectangular-vs-circular-hollow-sections-pros-cons-and-applications/. [Accessed: Dec. 9, 2026].
