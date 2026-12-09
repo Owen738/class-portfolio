@@ -161,6 +161,7 @@ Based of of this comparison, the 2m tall truss had the lightest weight (156.6kg)
 ### Material Selection
 
 Structural steel was selected due to its high load bearing capacity [2].
+
 | Property | Value |
 | --- | --- |
 | Young's modulus | 200 (GPa) |
@@ -273,3 +274,7 @@ If I were to continue developing this design, I would also investigate the use o
 [2] U.S. Bridge, “Advantages of steel truss bridge construction,” Short Span Steel Bridge Alliance. [Online]. Available: https://www.shortspansteelbridges.org/steel-truss-bridge-advantages/. [Accessed: Dec. 9, 2026].
 
 [3] Pratley’s Builders Beams, “Comparing rectangular vs circular hollow sections: Pros, cons & applications,” Pratley’s, Jun. 6, 2025. [Online]. Available: https://pratleys.com/comparing-rectangular-vs-circular-hollow-sections-pros-cons-and-applications/. [Accessed: Dec. 9, 2026].
+
+## AI Disclosure
+
+AI was not used durring the design, analysis, or calculations for this project except to help with explaining how to use the unit loading method with is beyond the scope of MAE 2020. Additionally AI was used to help with formatting parts of the .md file and converting equations into Latex. It was also used during research to find relevant sources.
