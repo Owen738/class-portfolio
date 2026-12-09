@@ -121,36 +121,36 @@ The same analysis was performed with panel count fixed to 6, and truss heights o
 
 <figure style="width: 85%; margin: 1.5rem auto;">
   <img src="{{ '/assets/images/height%20comparison%202m.png' | relative_url }}" alt="2 m Warren truss height comparison" style="display: block; width: 100%; height: auto;">
-  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>2 m truss height — comparison model.</em></figcaption>
+  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>2m tall 6-panel Warren truss</em></figcaption>
 </figure>
 
 <figure style="width: 85%; margin: 1.5rem auto;">
   <img src="{{ '/assets/images/height%20comparison%202m%20data.png' | relative_url }}" alt="2 m Warren truss height comparison data" style="display: block; width: 100%; height: auto;">
-  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>2 m truss height — analysis data.</em></figcaption>
+  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>2m tall 6-panel Warren truss analysis</em></figcaption>
 </figure>
 
 #### 2.5 m Truss Height
 
 <figure style="width: 85%; margin: 1.5rem auto;">
   <img src="{{ '/assets/images/height%20comparison%202.5m.png' | relative_url }}" alt="2.5 m Warren truss height comparison" style="display: block; width: 100%; height: auto;">
-  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>2.5 m truss height — comparison model.</em></figcaption>
+  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>2.5m tall 6-panel Warren truss</em></figcaption>
 </figure>
 
 <figure style="width: 85%; margin: 1.5rem auto;">
   <img src="{{ '/assets/images/height%20comparison%202.5m%20data.png' | relative_url }}" alt="2.5 m Warren truss height comparison data" style="display: block; width: 100%; height: auto;">
-  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>2.5 m truss height — analysis data.</em></figcaption>
+  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>2.5m tall 6-panel Warren truss analysis</em></figcaption>
 </figure>
 
 #### 3 m Truss Height
 
 <figure style="width: 85%; margin: 1.5rem auto;">
   <img src="{{ '/assets/images/height%20comparison%203m.png' | relative_url }}" alt="3 m Warren truss height comparison" style="display: block; width: 100%; height: auto;">
-  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>3 m truss height — comparison model.</em></figcaption>
+  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>3m tall 6-panel Warren truss</em></figcaption>
 </figure>
 
 <figure style="width: 85%; margin: 1.5rem auto;">
   <img src="{{ '/assets/images/height%20comparison%203m%20data.png' | relative_url }}" alt="3 m Warren truss height comparison data" style="display: block; width: 100%; height: auto;">
-  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>3 m truss height — analysis data.</em></figcaption>
+  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>3m tall 6-panel Warren truss analysis</em></figcaption>
 </figure>
 
 #### Analysis
@@ -179,7 +179,7 @@ Members were sized using the same formula's as before. However, a load of 90kN w
 
 <figure style="width: 85%; margin: 1.5rem auto;">
   <img src="{{ '/assets/images/FS%203%20Ideal%20Sizing.png' | relative_url }}" alt="Truss member sizing for a factor of safety of 3" style="display: block; width: 100%; height: auto;">
-  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>Ideal member sizing for a factor of safety of 3.</em></figcaption>
+  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>Ideal truss load diagram (FOS = 3)</em></figcaption>
 </figure>
 
 <figure style="width: 85%; margin: 1.5rem auto;">
