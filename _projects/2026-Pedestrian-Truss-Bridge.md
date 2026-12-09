@@ -10,7 +10,7 @@ imagealt: # Describe the project image once added.
 
 ## Introduction
 
-This project required me to design a light weight pedestrian bridge across a narrow gorge. I began by researching truss layouts. As my goal was to create a small bridge with low mass, I settled on a Warren truss, which requires minimal materials and is efficient for short spans [1]. Once I had settled on the Warren truss, I evaluated 4-panel, 6-panel, and 8-panel designs, fixing truss height, material, and crossectional shape. I applied an identical load to the 3 designs and calculated the minimum mass each truss would need to be, based off of buckling for members in compression (long thin structural steel members in compression will almost always buckle before reaching yeild stress) and yield stress for members in tension. The six-panel design was selected due to being the lightest. I then conducted the same analysis process on 3 6-panel designs, comparing truss heights of 2m, 2.5m, and 3m. The lightest design after these analyses was a 6-panel Warren truss with a height of 2m.
+This project required me to design a light weight pedestrian bridge across a narrow gorge. I began by researching truss layouts. As my goal was to create a small bridge with low mass, I settled on a Warren truss, which requires minimal materials and is efficient for short spans [1]. Once I had settled on the Warren truss, I evaluated 4-panel, 6-panel, and 8-panel designs, fixing truss height, material, and crossectional shape. I applied an identical load to the 3 designs and calculated the minimum mass each truss would need to be, based off of buckling for members in compression (long thin structural steel members in compression will almost always buckle before reaching yield stress) and yield stress for members in tension. The six-panel design was selected due to being the lightest. I then conducted the same analysis process on 3 6-panel designs, comparing truss heights of 2m, 2.5m, and 3m. The lightest design after these analyses was a 6-panel Warren truss with a height of 2m.
 
 With my overall geometry selected, I researched materials and settled on structural steel due to its high load bearing capacity [2]. For the cross-sectional area I selected a solid circle. Circular cross-sections minimize exposed surface area, thus making truss members more resistant to environmental effects such as ice build-up (a common problem in Ithaca), and leading to a longer lasting bridge [3].
 
@@ -150,23 +150,55 @@ The same analysis was performed with panel count fixed to 6, and truss heights o
   <figcaption style="text-align: center; margin-top: 0.5rem;"><em>3 m truss height — analysis data.</em></figcaption>
 </figure>
 
-## Detailed Truss Geometry and Loading Analysis
-
-[Add the dimensioned geometry, joint and member labels, loading diagram, support reactions, and member forces. Include a representative method-of-joints hand calculation.]
-
-<!-- Figure format used by this portfolio:
-![Description of figure]({{ '/assets/images/filename.png' | relative_url }})
-
-*Figure 1. Figure caption.*
--->
+#### Analysis
+Based of of this comparison, the 2m tall truss had the lightest weight (156.6kg). Therefore, the final selected geometry for the bridge is a 6-panel Warren bridge with a truss height of 2m.
 
 ## Material Selection and Member Sizing
 
-[Document the selected material properties, cross sections, member dimensions, and yielding and buckling checks.]
+### Material Selection
+
+Structural steel was selected due to its high load bearing capacity [2].
+| Property | Value |
+| --- | --- |
+| Young's modulus | 200 (GPa) |
+| Density | 7860 ($$\mathrm{kg/m^3}$$) |
+| Yield stress | 250 (MPa) |
+
+### Cross-Sectional Geometry
+
+Solid circular cross sections were chosen to minimize exposed surface area. In an area with harsh weather, such as Ithaca, ice buildup, salt, and other environmental factors are likely to cause wear over time. Minimizing surface area results in a longer lasting bridge [3].
+
+### Sizing Protocol
+
+Members were sized using the same formula's as before. However, a load of 90kN was applied to the bridge in order to size to a factor of safety of 3. Compression members were again sized based off of buckling and tension members were sized based off of yield stress.
+
+### Sizing
+
+<figure style="width: 85%; margin: 1.5rem auto;">
+  <img src="{{ '/assets/images/FS%203%20Ideal%20Sizing.png' | relative_url }}" alt="Truss member sizing for a factor of safety of 3" style="display: block; width: 100%; height: auto;">
+  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>Ideal member sizing for a factor of safety of 3.</em></figcaption>
+</figure>
+
+<figure style="width: 85%; margin: 1.5rem auto;">
+  <img src="{{ '/assets/images/FS%203%20Ideal%20Sizing%20Data.png' | relative_url }}" alt="Ideal member sizing data for a factor of safety of 3" style="display: block; width: 100%; height: auto;">
+  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>Ideal member sizing data for a factor of safety of 3.</em></figcaption>
+</figure>
+
 
 ## Self-Weight Analysis
+The mass of each member was applied equally to its respective nodes, and again method of joints (example already shown) was used to determine the internal loads in each member, and confirm no member had a factor of safety below 2. For compression members yield stress and buckling were used to determine the lowest factor of safety, while for tension members only yield stress was used to evaluate the factor of safety.
 
-[Calculate structural mass, distribute member weights to the joints, and present updated member forces and factors of safety.]
+<figure style="width: 85%; margin: 1.5rem auto;">
+  <img src="{{ '/assets/images/Self%20included%20loads.png' | relative_url }}" alt="Truss loading with member self-weight included" style="display: block; width: 100%; height: auto;">
+  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>Truss loading with self-weight included.</em></figcaption>
+</figure>
+
+<figure style="width: 85%; margin: 1.5rem auto;">
+  <img src="{{ '/assets/images/self%20included%20data.png' | relative_url }}" alt="Truss analysis data with member self-weight included" style="display: block; width: 100%; height: auto;">
+  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>Analysis data with self-weight included.</em></figcaption>
+</figure>
+
+All members had factors of safety above two, meaning that the design passed the factor of safety design requirement (FOS >= 2.0).
 
 ## Vertical Deflection Analysis
 
