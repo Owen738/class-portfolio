@@ -46,23 +46,23 @@ After researching different truss designs, I selected the Warren truss for its e
 
 ## Preliminary Design Comparison
 
+Each design was constructed in truzme.com where I could visualize the truss and analyze member lengths.
+
+<img src="{{ '/assets/images/base-6panel-truss.png' | relative_url }}" alt="Base six-panel Warren truss model" style="display: block; width: 85%; max-width: 85%; height: auto; margin: 1rem auto;">
+
 ### Evaluated configurations
 
 <img src="{{ '/assets/images/4-6-8-panel.png' | relative_url }}" alt="Comparison of four-, six-, and eight-panel Warren truss configurations" style="display: block; width: 85%; max-width: 85%; height: auto; margin: 1rem auto;">
 *4-panel Warren: 15 members, 6-panel Warren: 23 members, 8-panel Warren: 31 members*
 
-### Fixed Comparison Parameters
+### Panel Comparison: Fixed Comparison Parameters
  
 | Truss height | 2.5 m |
 | Cross-sectional shape | solid circle |
 | Vertical load | 30 kN |
 | Material | Structural Steel |
 
-### Panel Comparison
-
-Each design was constructed in truzme.com where I could visualize the truss and analyze member lengths.
-
-<img src="{{ '/assets/images/base-6panel-truss.png' | relative_url }}" alt="Base six-panel Warren truss model" style="display: block; width: 85%; max-width: 85%; height: auto; margin: 1rem auto;">
+### Panel Comparison: Analysis
 
 An evenly distributed load of 15kN was applied to the trusses by placing a load on each node corresponding to the amount of the bridge that node supports. This is why the two nodes on the end have half the load of the central nodes.
 
@@ -90,7 +90,7 @@ Using this software I was able to find the internal loads and reaction forces fo
 
 I selected a circular solid member cross-section and structural steel member material to fix material properties in my comparison. Using member length, member load, and the properties of solid circular structural steel members, I was able to calculate the minimum volume and mass that each member would have to be to support the 15kN load. For members in compression this was determined based on buckling, while for members in tension this was determined based on yield stress.
 - Required volume for compression members was calculated using the formula $$V_{\min} = \pi L\sqrt{\frac{4PL^2}{\pi^3 E}}$$
-- Required for tension members was calculated using the formula $$V_{\min} = \frac{|P|L}{\sigma_y}$$
+- Required volume for tension members was calculated using the formula $$V_{\min} = \frac{\lvert P \rvert L}{\sigma_y}$$
 - Required mass was calculated using the formula $$m = \rho V$$
 
 <figure style="width: 85%; margin: 1.5rem auto;">
@@ -110,9 +110,45 @@ I selected a circular solid member cross-section and structural steel member mat
 
 With all other parameters fixed, a 6-panel truss is the lightest design, and it thus selected for this project.
 
-### Height Comparison
+### Height Comparison: Analysis
 
+The same analysis was performed with panel count fixed to 6, and truss heights of 2m, 2.5m, and 3m were compared.
 
+#### 2 m Truss Height
+
+<figure style="width: 85%; margin: 1.5rem auto;">
+  <img src="{{ '/assets/images/height%20comparison%202m.png' | relative_url }}" alt="2 m Warren truss height comparison" style="display: block; width: 100%; height: auto;">
+  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>2 m truss height — comparison model.</em></figcaption>
+</figure>
+
+<figure style="width: 85%; margin: 1.5rem auto;">
+  <img src="{{ '/assets/images/height%20comparison%202m%20data.png' | relative_url }}" alt="2 m Warren truss height comparison data" style="display: block; width: 100%; height: auto;">
+  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>2 m truss height — analysis data.</em></figcaption>
+</figure>
+
+#### 2.5 m Truss Height
+
+<figure style="width: 85%; margin: 1.5rem auto;">
+  <img src="{{ '/assets/images/height%20comparison%202.5m.png' | relative_url }}" alt="2.5 m Warren truss height comparison" style="display: block; width: 100%; height: auto;">
+  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>2.5 m truss height — comparison model.</em></figcaption>
+</figure>
+
+<figure style="width: 85%; margin: 1.5rem auto;">
+  <img src="{{ '/assets/images/height%20comparison%202.5m%20data.png' | relative_url }}" alt="2.5 m Warren truss height comparison data" style="display: block; width: 100%; height: auto;">
+  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>2.5 m truss height — analysis data.</em></figcaption>
+</figure>
+
+#### 3 m Truss Height
+
+<figure style="width: 85%; margin: 1.5rem auto;">
+  <img src="{{ '/assets/images/height%20comparison%203m.png' | relative_url }}" alt="3 m Warren truss height comparison" style="display: block; width: 100%; height: auto;">
+  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>3 m truss height — comparison model.</em></figcaption>
+</figure>
+
+<figure style="width: 85%; margin: 1.5rem auto;">
+  <img src="{{ '/assets/images/height%20comparison%203m%20data.png' | relative_url }}" alt="3 m Warren truss height comparison data" style="display: block; width: 100%; height: auto;">
+  <figcaption style="text-align: center; margin-top: 0.5rem;"><em>3 m truss height — analysis data.</em></figcaption>
+</figure>
 
 ## Detailed Truss Geometry and Loading Analysis
 
